@@ -68,4 +68,4 @@ CC BY 4.0 â€” Attribution required. Commercial use permitted.
 
 ---
 <!-- manteclaw-funnel -->
-**More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Offline dev-tool bundles: [DeFi Calculators](https://payhip.com/b/xyVOv) and more at https://payhip.com/Manteclaw
+**More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Offline dev-tool bundles: [Uniswap & DEX Math Toolkit](https://payhip.com/b/nCLmS) and more at https://payhip.com/Manteclaw
